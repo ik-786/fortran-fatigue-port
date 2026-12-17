@@ -1,0 +1,73 @@
+ FATLIF 3.4   FATIGUE LIFE FROM STRESS HISTORIES
+ CRANE RUNWAY GIRDER, TOP FLANGE WELD AT STIFFENER, BAY 7                
+
+ ULTIMATE STRENGTH        470.0 MPA
+ YIELD STRENGTH           355.0 MPA
+ FAT CLASS (2E6)           80.0 MPA
+ SLOPES M1, M2         3.00  5.00
+ KNEE AT                5000000 CYCLES, RANGE    58.945
+ CUT-OFF AT           100000000 CYCLES
+ SCF                      2.700   APPLIED AS   2
+ MEAN STRESS         GOODMAN
+ S-N CURVE           BILINEAR WITH CUT-OFF
+
+ CASE  1  LIFT20T    POINTS   180   REPEATS      9000   HOURS/BLOCK     0.25   GATE    5.00
+   MAX     159.00  MIN     -12.00  PEAK-VALLEY POINTS    27 ( 15 PCT)  REVERSALS IN LIFE      243000
+   RAINFLOW PASS   1:    17 RANGES,     13.0 FULL CYCLES,    8 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00     21.38         0.0   0.00000E+00
+      2     21.38     42.75         0.0   0.00000E+00
+      3     42.75     64.12         0.0   0.00000E+00
+      4     64.12     85.50         0.5   0.37894E-06
+      5     85.50    106.88         2.0   0.32758E-05
+      6    106.88    128.25         3.0   0.82787E-05
+      7    128.25    149.62         4.5   0.19002E-04
+      8    149.62    171.00         3.0   0.20607E-04
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1    12    144.00     65.00   3    167.11     1.0    4.55739E-06
+      2     7    143.00     67.50   3    166.98     1.0    4.54678E-06
+      3    13    171.00     73.50   3    202.70     0.5    4.06651E-06
+      4     6    134.00     77.00   3    160.25     1.0    4.01911E-06
+      5    14    170.00     74.00   3    201.77     0.5    4.01074E-06
+      6     5    132.00     80.00   3    159.08     1.0    3.93117E-06
+      7     3    166.00     71.00   3    195.54     0.5    3.65064E-06
+      8    11    128.00     66.00   3    148.91     1.0    3.22463E-06
+      9    15    158.00     68.00   3    184.73     0.5    3.07792E-06
+     10    16    155.00     69.50   3    181.90     0.5    2.93867E-06
+
+   DAMAGE PER BLOCK   0.515419E-04   IN LIFE   0.463877E+00   BLOCKS TO FAILURE   0.1940E+05
+
+ CASE  2  TRAVEL     POINTS    96   REPEATS     25000   HOURS/BLOCK     0.75   GATE    0.00
+   MAX     100.00  MIN     -50.00  PEAK-VALLEY POINTS    28 ( 29 PCT)  REVERSALS IN LIFE      700000
+   RAINFLOW PASS   2:    19 RANGES,     13.5 FULL CYCLES,   11 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00     18.75         0.0   0.00000E+00
+      2     18.75     37.50         1.0   0.00000E+00
+      3     37.50     56.25         3.0   0.35741E-06
+      4     56.25     75.00         0.0   0.00000E+00
+      5     75.00     93.75         2.5   0.11987E-05
+      6     93.75    112.50         1.5   0.16608E-05
+      7    112.50    131.25         2.5   0.57396E-05
+      8    131.25    150.00         3.0   0.11650E-04
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1     9    125.00     12.50   1    128.42     1.0    2.06800E-06
+      2    11    150.00     25.00   1    158.43     0.5    1.94159E-06
+      3    12    150.00     25.00   1    158.43     0.5    1.94159E-06
+      4    13    150.00     25.00   1    158.43     0.5    1.94159E-06
+      5    15    150.00     25.00   1    158.43     0.5    1.94159E-06
+      6    16    150.00     25.00   1    158.43     0.5    1.94159E-06
+      7    17    150.00     25.00   1    158.43     0.5    1.94159E-06
+      8     5    125.00     37.50   2    135.84     0.5    1.22387E-06
+      9     3    125.00     37.50   2    135.84     0.5    1.22387E-06
+     10    18    125.00     37.50   2    135.84     0.5    1.22387E-06
+
+   DAMAGE PER BLOCK   0.206061E-04   IN LIFE   0.515153E+00   BLOCKS TO FAILURE   0.4853E+05
+
+
+ ALL  2 CASES   HOURS       21000.0   REVERSALS      943000   DAMAGE  0.97903010D+00
+ FATIGUE LIFE   2.14498E+04 HOURS
+ DESIGN LIFE MET
