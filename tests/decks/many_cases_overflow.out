@@ -1,0 +1,167 @@
+ FATLIF 3.4   FATIGUE LIFE FROM STRESS HISTORIES
+ HIGHWAY BRIDGE CROSS GIRDER, 5 TRAFFIC CLASSES, 120 YEAR SPECTRUM       
+
+ ULTIMATE STRENGTH        490.0 MPA
+ YIELD STRENGTH           355.0 MPA
+ FAT CLASS (2E6)           71.0 MPA
+ SLOPES M1, M2         3.00  5.00
+ KNEE AT                5000000 CYCLES, RANGE    52.313
+ CUT-OFF AT           100000000 CYCLES
+ SCF                      2.450   APPLIED AS   2
+ MEAN STRESS         GOODMAN
+ S-N CURVE           BILINEAR WITH CUT-OFF
+
+ CASE  1  CLASS1     POINTS   200   REPEATS  15000000   HOURS/BLOCK     0.01   GATE    0.00
+   MAX      12.00  MIN      -8.50  PEAK-VALLEY POINTS    90 ( 45 PCT)  REVERSALS IN LIFE  1350000000
+   RAINFLOW PASS   1:    49 RANGES,     44.5 FULL CYCLES,    9 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00      2.05        28.5   0.00000E+00
+      2      2.05      4.10         8.5   0.00000E+00
+      3      4.10      6.15         1.5   0.00000E+00
+      4      6.15      8.20         3.5   0.00000E+00
+      5      8.20     10.25         0.0   0.00000E+00
+      6     10.25     12.30         0.0   0.00000E+00
+      7     12.30     14.35         1.0   0.00000E+00
+      8     14.35     16.40         0.5   0.00000E+00
+      9     16.40     18.45         0.0   0.00000E+00
+     10     18.45     20.50         1.0   0.00000E+00
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1     1      2.00      1.50   0      2.01     1.0    0.00000E+00
+      2     2      0.50      2.75   0      0.50     1.0    0.00000E+00
+      3     3      3.00      1.50   0      3.01     0.5    0.00000E+00
+      4     4      2.50      1.25   0      2.51     1.0    0.00000E+00
+      5     5      2.50     -0.25   0      2.50     1.0    0.00000E+00
+      6     6      7.00     -0.50   0      7.00     0.5    0.00000E+00
+      7     7      1.50      1.75   0      1.51     1.0    0.00000E+00
+      8     8      1.50     -0.25   0      1.50     1.0    0.00000E+00
+      9     9      7.50     -0.25   0      7.50     0.5    0.00000E+00
+     10    10      2.00     -1.50   0      2.00     1.0    0.00000E+00
+
+   DAMAGE PER BLOCK   0.000000E+00   IN LIFE   0.000000E+00   NO DAMAGING CYCLES
+
+ CASE  2  CLASS2     POINTS   240   REPEATS  12500000   HOURS/BLOCK     0.01   GATE    0.50
+   MAX      12.50  MIN     -12.50  PEAK-VALLEY POINTS    33 ( 13 PCT)  REVERSALS IN LIFE   412500000
+   RAINFLOW PASS   2:    22 RANGES,     16.0 FULL CYCLES,   12 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00      2.50         0.0   0.00000E+00
+      2      2.50      5.00         0.0   0.00000E+00
+      3      5.00      7.50         0.0   0.00000E+00
+      4      7.50     10.00         0.0   0.00000E+00
+      5     10.00     12.50         0.0   0.00000E+00
+      6     12.50     15.00        12.0   0.00000E+00
+      7     15.00     17.50         0.0   0.00000E+00
+      8     17.50     20.00         0.0   0.00000E+00
+      9     20.00     22.50         0.0   0.00000E+00
+     10     22.50     25.00         4.0   0.00000E+00
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1     1     12.50      6.25   0     12.66     0.5    0.00000E+00
+      2     2     12.50      6.25   0     12.66     0.5    0.00000E+00
+      3     3     12.50      6.25   0     12.66     0.5    0.00000E+00
+      4     4     25.00      0.00   0     25.00     0.5    0.00000E+00
+      5     5     12.50      6.25   0     12.66     1.0    0.00000E+00
+      6     6     12.50      6.25   0     12.66     1.0    0.00000E+00
+      7     7     12.50      6.25   0     12.66     1.0    0.00000E+00
+      8     8     12.50      6.25   0     12.66     1.0    0.00000E+00
+      9     9     25.00      0.00   0     25.00     0.5    0.00000E+00
+     10    10     25.00      0.00   0     25.00     0.5    0.00000E+00
+
+   DAMAGE PER BLOCK   0.000000E+00   IN LIFE   0.000000E+00   NO DAMAGING CYCLES
+
+ CASE  3  CLASS3     POINTS   280   REPEATS  10000000   HOURS/BLOCK     0.01   GATE    1.00
+   MAX      23.50  MIN     -30.00  PEAK-VALLEY POINTS   119 ( 42 PCT)  REVERSALS IN LIFE  1190000000
+   RAINFLOW PASS   3:    64 RANGES,     59.0 FULL CYCLES,   10 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00      5.35        38.5   0.00000E+00
+      2      5.35     10.70        10.0   0.00000E+00
+      3     10.70     16.05         5.5   0.00000E+00
+      4     16.05     21.40         2.0   0.00000E+00
+      5     21.40     26.75         0.0   0.00000E+00
+      6     26.75     32.10         1.5   0.00000E+00
+      7     32.10     37.45         0.0   0.00000E+00
+      8     37.45     42.80         0.5   0.25504E-07
+      9     42.80     48.15         0.0   0.00000E+00
+     10     48.15     53.50         1.0   0.17545E-06
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1    60     53.50     -3.25   0     53.50     0.5    1.06961E-07
+      2    41     48.50     -5.75   0     48.50     0.5    6.84936E-08
+      3    61     39.50      3.75   0     39.80     0.5    2.55041E-08
+      4     4      6.00      5.50   0      6.07     1.0    0.00000E+00
+      5     5     13.00      3.00   0     13.08     0.5    0.00000E+00
+      6     6      4.00     -4.00   0      4.00     1.0    0.00000E+00
+      7     7     18.50      0.25   0     18.51     0.5    0.00000E+00
+      8     8      1.00      5.00   0      1.01     1.0    0.00000E+00
+      9     9      9.00      6.50   0      9.12     1.0    0.00000E+00
+     10    10      1.00      3.50   0      1.01     1.0    0.00000E+00
+
+   DAMAGE PER BLOCK   0.200959E-06   IN LIFE   0.200959E+01   BLOCKS TO FAILURE   0.4976E+07
+
+ CASE  4  CLASS4     POINTS   320   REPEATS   7500000   HOURS/BLOCK     0.01   GATE    1.50
+   MAX      37.50  MIN     -25.00  PEAK-VALLEY POINTS    76 ( 23 PCT)  REVERSALS IN LIFE   570000000
+   RAINFLOW PASS   4:    45 RANGES,     37.5 FULL CYCLES,   15 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00      6.25         0.0   0.00000E+00
+      2      6.25     12.50         0.0   0.00000E+00
+      3     12.50     18.75        30.5   0.00000E+00
+      4     18.75     25.00         0.0   0.00000E+00
+      5     25.00     31.25         3.0   0.00000E+00
+      6     31.25     37.50         0.0   0.00000E+00
+      7     37.50     43.75         1.5   0.63370E-07
+      8     43.75     50.00         0.0   0.00000E+00
+      9     50.00     56.25         0.5   0.90762E-07
+     10     56.25     62.50         2.0   0.70891E-06
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1    22     62.50      6.25   0     63.31     0.5    1.77227E-07
+      2    28     62.50      6.25   0     63.31     0.5    1.77227E-07
+      3    42     62.50      6.25   0     63.31     0.5    1.77227E-07
+      4    44     62.50      6.25   0     63.31     0.5    1.77227E-07
+      5    12     50.00     12.50   1     51.31     0.5    9.07622E-08
+      6    41     37.50      6.25   0     37.98     1.0    4.03649E-08
+      7    45     37.50     18.75   1     38.99     0.5    2.30050E-08
+      8     8     12.50     -6.25   0     12.50     0.5    0.00000E+00
+      9     9     12.50     -6.25   0     12.50     0.5    0.00000E+00
+     10    10     12.50     18.75   1     13.00     1.0    0.00000E+00
+
+   DAMAGE PER BLOCK   0.863041E-06   IN LIFE   0.647281E+01   BLOCKS TO FAILURE   0.1159E+07
+
+ CASE  5  CLASS5     POINTS   360   REPEATS   5000000   HOURS/BLOCK     0.01   GATE    2.00
+   MAX      28.00  MIN     -69.50  PEAK-VALLEY POINTS   149 ( 41 PCT)  REVERSALS IN LIFE   745000000
+   RAINFLOW PASS   5:    78 RANGES,     74.0 FULL CYCLES,    8 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00      9.75        51.5   0.00000E+00
+      2      9.75     19.50         9.0   0.00000E+00
+      3     19.50     29.25         8.0   0.00000E+00
+      4     29.25     39.00         3.0   0.43631E-07
+      5     39.00     48.75         1.5   0.13385E-06
+      6     48.75     58.50         0.0   0.00000E+00
+      7     58.50     68.25         0.0   0.00000E+00
+      8     68.25     78.00         0.0   0.00000E+00
+      9     78.00     87.75         0.0   0.00000E+00
+     10     87.75     97.50         1.0   0.11482E-05
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1    74     97.50    -20.75  -1     97.50     0.5    6.47409E-07
+      2    25     89.50    -24.75  -1     89.50     0.5    5.00765E-07
+      3    19     44.50     -9.25   0     44.50     1.0    8.90782E-08
+      4    75     44.00      6.00   0     44.55     0.5    4.47670E-08
+      5    34     31.50      4.25   0     31.78     1.0    1.65364E-08
+      6     9     31.00     -5.00   0     31.00     1.0    1.46144E-08
+      7    46     29.50      8.75   0     30.04     1.0    1.24798E-08
+      8     8      4.00     -2.50   0      4.00     1.0    0.00000E+00
+      9     1      9.00      3.50   0      9.06     0.5    0.00000E+00
+     10    10      3.00      5.50   0      3.03     1.0    0.00000E+00
+
+   DAMAGE PER BLOCK   0.132565E-05   IN LIFE   0.662825E+01   BLOCKS TO FAILURE   0.7543E+06
+
+
+ ALL  5 CASES   HOURS      500000.0   REVERSALS   -27467296   DAMAGE  0.15110644D+02
+ FATIGUE LIFE   3.30893E+04 HOURS
+ *** DESIGN LIFE NOT MET ***

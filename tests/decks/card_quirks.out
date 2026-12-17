@@ -1,0 +1,77 @@
+ FATLIF 3.4   FATIGUE LIFE FROM STRESS HISTORIES
+ RAIL BOGIE FRAME, DECK TRANSCRIBED FROM 1988 PUNCHED CARDS              
+
+ ULTIMATE STRENGTH        520.0 MPA
+ YIELD STRENGTH           355.0 MPA
+ FAT CLASS (2E6)           71.0 MPA
+ SLOPES M1, M2         3.00  5.00
+ KNEE AT                5000000 CYCLES, RANGE    52.313
+ CUT-OFF AT           100000000 CYCLES
+ SCF                      1.850   APPLIED AS   1
+ MEAN STRESS         GOODMAN
+ S-N CURVE           BILINEAR WITH CUT-OFF
+
+ CASE  1  CURVE      POINTS   150   REPEATS     40000   HOURS/BLOCK     0.50   GATE    1.50
+   MAX      96.13  MIN     -64.23  PEAK-VALLEY POINTS    69 ( 46 PCT)  REVERSALS IN LIFE     2760000
+   RAINFLOW PASS   1:    37 RANGES,     34.0 FULL CYCLES,    6 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00     16.04        18.5   0.00000E+00
+      2     16.04     32.07         6.5   0.29822E-07
+      3     32.07     48.11         4.0   0.22250E-06
+      4     48.11     64.14         2.0   0.53470E-06
+      5     64.14     80.18         0.5   0.33863E-06
+      6     80.18     96.22         0.0   0.00000E+00
+      7     96.22    112.25         1.0   0.22767E-05
+      8    112.25    128.29         0.5   0.17633E-05
+      9    128.29    144.32         0.5   0.18988E-05
+     10    144.32    160.36         0.5   0.31626E-05
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1    34    160.36     15.95   1    165.43     0.5    3.16259E-06
+      2    32    111.41     27.71   1    117.68     1.0    2.27668E-06
+      3    13    138.25      4.89   0    139.56     0.5    1.89882E-06
+      4    35    127.71     32.27   1    136.16     0.5    1.76329E-06
+      5     2     72.88     37.58   2     78.56     0.5    3.38629E-07
+      6     9     59.42    -31.05  -1     59.42     1.0    2.93084E-07
+      7    30     52.24     32.44   1     55.72     1.0    2.41619E-07
+      8    21     43.33      8.09   0     44.01     1.0    8.43223E-08
+      9    16     42.15     14.31   1     43.34     1.0    7.80865E-08
+     10    27     35.45     38.54   2     38.29     1.0    4.20040E-08
+
+   DAMAGE PER BLOCK   0.102270E-04   IN LIFE   0.409081E+00   BLOCKS TO FAILURE   0.9778E+05
+
+ CASE  2  SWITCH     POINTS    61   REPEATS     30000   HOURS/BLOCK     0.05   GATE    0.00
+   MAX      75.89  MIN    -145.21  PEAK-VALLEY POINTS    30 ( 49 PCT)  REVERSALS IN LIFE      900000
+   RAINFLOW PASS   2:    18 RANGES,     14.5 FULL CYCLES,    7 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00     22.11         6.5   0.00000E+00
+      2     22.11     44.22         4.5   0.11497E-06
+      3     44.22     66.33         0.5   0.98828E-07
+      4     66.33     88.44         0.5   0.33509E-06
+      5     88.44    110.55         0.5   0.49175E-06
+      6    110.55    132.66         0.0   0.00000E+00
+      7    132.66    154.77         1.0   0.45794E-05
+      8    154.77    176.88         0.0   0.00000E+00
+      9    176.88    198.99         0.5   0.47918E-05
+     10    198.99    221.10         0.5   0.75497E-05
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1    16    221.10    -34.66  -1    221.10     0.5    7.54973E-06
+      2    15    190.01    -50.21  -2    190.01     0.5    4.79175E-06
+      3    13    148.55    -54.01  -2    148.55     1.0    4.57944E-06
+      4     5     88.90      0.35   0     88.96     0.5    4.91753E-07
+      5    17     72.30     39.74   2     78.28     0.5    3.35089E-07
+      6     3     52.19    -18.00  -1     52.19     0.5    9.88275E-08
+      7     8     44.09    -78.29  -3     44.09     1.0    8.50496E-08
+      8    11     34.13    -18.16  -1     34.13     1.0    2.36403E-08
+      9    18     29.03     18.10   1     30.08     0.5    6.28245E-09
+     10    10     13.97    -23.10  -1     13.97     1.0    0.00000E+00
+
+   DAMAGE PER BLOCK   0.179616E-04   IN LIFE   0.538847E+00   BLOCKS TO FAILURE   0.5567E+05
+
+
+ ALL  2 CASES   HOURS       21500.0   REVERSALS     3660000   DAMAGE  0.94792800D+00
+ FATIGUE LIFE   2.26810E+04 HOURS
+ DESIGN LIFE MET

@@ -1,0 +1,57 @@
+ FATLIF 3.4   FATIGUE LIFE FROM STRESS HISTORIES
+ WIND TURBINE TOWER FLANGE, 10 MIN RECORD AT 6.7 HZ, POWER PRODUCTION    
+
+ ULTIMATE STRENGTH        500.0 MPA
+ YIELD STRENGTH           355.0 MPA
+ FAT CLASS (2E6)           71.0 MPA
+ SLOPES M1, M2         3.00  5.00
+ KNEE AT                5000000 CYCLES, RANGE    52.313
+ CUT-OFF AT           100000000 CYCLES
+ SCF                      1.000   APPLIED AS   1
+ MEAN STRESS         GOODMAN
+ S-N CURVE           BILINEAR WITH CUT-OFF
+
+ CASE  1  DLC1.2     POINTS  4000   REPEATS     52560   HOURS/BLOCK     0.17   GATE    0.30
+   MAX      63.70  MIN     -22.05  PEAK-VALLEY POINTS  1662 ( 41 PCT)  REVERSALS IN LIFE    87354720
+   RAINFLOW PASS   1:   842 RANGES,    830.5 FULL CYCLES,   23 HALF CYCLES
+
+    BIN      FROM        TO      CYCLES        DAMAGE
+      1      0.00      4.29       192.0   0.00000E+00
+      2      4.29      8.57       216.0   0.00000E+00
+      3      8.57     12.86       184.0   0.00000E+00
+      4     12.86     17.15        99.0   0.00000E+00
+      5     17.15     21.44        29.5   0.00000E+00
+      6     21.44     25.72         2.0   0.00000E+00
+      7     25.72     30.01         1.0   0.14383E-07
+      8     30.01     34.30         1.0   0.17379E-07
+      9     34.30     38.59         0.5   0.24662E-07
+     10     38.59     42.88         1.0   0.84975E-07
+     11     42.88     47.16         4.0   0.43961E-06
+     12     47.16     51.45         3.0   0.53190E-06
+     13     51.45     55.74        12.0   0.29119E-05
+     14     55.74     60.02        11.0   0.34109E-05
+     15     60.02     64.31        16.5   0.62197E-05
+     16     64.31     68.60        16.0   0.74674E-05
+     17     68.60     72.89        17.5   0.97847E-05
+     18     72.89     77.17        14.5   0.97732E-05
+     19     77.17     81.46         7.5   0.58418E-05
+     20     81.46     85.75         2.5   0.23096E-05
+
+   RANK CYCLE     RANGE      MEAN CLS  EQ.RANGE  CYCLES   DAMAGE/BLOCK
+      1   653     79.92     21.13   1     83.45     1.0    8.11743E-07
+      2   180     79.19     19.45   1     82.40     1.0    7.81473E-07
+      3   557     78.86     20.98   1     82.31     1.0    7.79138E-07
+      4   134     78.72     21.34   1     82.23     1.0    7.76746E-07
+      5   808     78.48     20.27   1     81.80     1.0    7.64524E-07
+      6   723     77.38     20.46   1     80.68     1.0    7.33697E-07
+      7   123     77.07     20.46   1     80.36     1.0    7.24891E-07
+      8   652     76.50     20.22   1     79.72     1.0    7.07885E-07
+      9   716     76.77     18.09   1     79.65     1.0    7.05941E-07
+     10   168     76.41     20.17   1     79.62     1.0    7.05192E-07
+
+   DAMAGE PER BLOCK   0.488321E-04   IN LIFE   0.256661E+01   BLOCKS TO FAILURE   0.2048E+05
+
+
+ ALL  1 CASES   HOURS        8935.2   REVERSALS    87354720   DAMAGE  0.25666126D+01
+ FATIGUE LIFE   3.48132E+03 HOURS
+ *** DESIGN LIFE NOT MET ***
